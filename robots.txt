@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /molakoin.html
+
+Sitemap: https://molako18.github.io/sitemap.xml
